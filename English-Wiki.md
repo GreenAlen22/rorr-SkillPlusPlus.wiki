@@ -40,12 +40,12 @@ Numbers read the way the game writes item stacking: the gain at level 1, then th
 | Slot | Skill | Per level |
 |:--:|---|---|
 | Z - Primary | **Blast** | +10% (+10% per level) skill damage, +10% (+10% per level) chance to pierce enemies. |
-| Z - Primary | **Whip** | +10% (+10% per level) skill damage, +20% (+20% per level) whip reach. |
-| X - Secondary | **Dynamite Toss** | +20% (+20% per level) blast radius, +1 stick every 2 levels. |
+| Z - Primary | **Whip** | +10% (+10% per level) chance to fire a chain lightning, +20% (+20% per level) whip reach. |
+| X - Secondary | **Dynamite Toss** | +20% (+20% per level) blast radius, +1 (+1 per level) dynamite sticks per throw. |
 | C - Utility | **Smokebomb** | +20% (+20% per level) skill damage, +0.5s (+0.5s per level) invisibility. |
 | C - Utility | **Flashbang** | +20% (+20% per level) flash radius, +1s (+1s per level) flash duration. |
-| V - Special | **Lights Out**<br>Ancient Scepter: Assassinate | +10% (+10% per level) skill damage, +10% (+10% per level) damage to targets below half health. |
-| V - Special | **Standoff**<br>Ancient Scepter: Quick Draw | +10% (+10% per level) skill damage, +5% (+5% per level) damage per Standoff stack. |
+| V - Special | **Lights Out**<br>Ancient Scepter: Assassinate | +25% (+25% per level) damage to targets below half health. |
+| V - Special | **Standoff**<br>Ancient Scepter: Quick Draw | +10% (+10% per level) Standoff duration, +10% (+10% per level) damage per Standoff stack. |
 
 </details>
 
@@ -69,9 +69,9 @@ Numbers read the way the game writes item stacking: the gain at level 1, then th
 
 | Slot | Skill | Per level |
 |:--:|---|---|
-| Z - Primary | **Double Tap** | +10% (+10% per level) skill damage, +10% (+10% per level) chance to fire a second bullet. |
+| Z - Primary | **Double Tap** | +8% (+8% per level) skill attack speed, +10% (+10% per level) chance to fire a second bullet. |
 | X - Secondary | **Full Metal Jacket** | +15% (+15% per level) skill damage, +1 bullet per shot every 2 levels. |
-| X - Secondary | **Combat Knife** | +10% (+10% per level) skill damage, +20% (+20% per level) knife slash size. |
+| X - Secondary | **Combat Knife** | +20% (+20% per level) knife slash size, +2 (+2 per level) Rusty Knife bleeds on hit. |
 | C - Utility | **Tactical Dive** | +0.2s (+0.2s per level, up to 1s) invulnerability after the roll, +10% (+10% per level) movement speed for 2s after the roll. |
 | C - Utility | **Tactical Slide** | +15% (+15% per level) attack speed while sliding, +1 charge every 2 levels. |
 | V - Special | **Suppressive Fire**<br>Ancient Scepter: Suppressive Barrage | +10% (+10% per level) skill damage, +2 (+2 per level) shots. |
@@ -117,10 +117,10 @@ Numbers read the way the game writes item stacking: the gain at level 1, then th
 | Slot | Skill | Per level |
 |:--:|---|---|
 | Z - Primary | **Tri-nade** | +1 grenade every 2 levels, +15% (+15% per level) blast radius. |
-| Z - Primary | **Mortar Barrage** | +20% (+20% per level) blast radius, +1 shell per volley every 3 levels. |
-| X - Secondary | **Bounding Mine** | +20% (+20% per level) blast radius, +1 mine per drop every 3 levels. |
+| Z - Primary | **Mortar Barrage** | +10% (+10% per level) blast radius, +1 shell per volley every 2 levels. |
+| X - Secondary | **Bounding Mine** | +1 (+1 per level) mines per drop. |
 | X - Secondary | **Shockwave  Mine** | +1 (+1 per level) mine triggers, +20% (+20% per level) blast radius. |
-| C - Utility | **Thermal Harpoons** | +1 harpoon per volley every 2 levels, +1 charge every 2 levels. |
+| C - Utility | **Thermal Harpoons** | +10% (+10% per level) skill damage, +1 (+1 per level) harpoons per volley. |
 | V - Special | **Auto Turret**<br>Ancient Scepter: Auto Turret Mk. 2 | +15% (+15% per level) turret attack speed, +1 charge every 2 levels. |
 | V - Special | **V.0.2 Prototype Laser Turret**<br>Ancient Scepter: V.0.5 Beta Laser Turret | +15% (+15% per level) turret charge speed, +20 (+20 per level) turret armor. |
 
@@ -147,11 +147,11 @@ Numbers read the way the game writes item stacking: the gain at level 1, then th
 | Slot | Skill | Per level |
 |:--:|---|---|
 | Z - Primary | **Strafe** | +10% (+10% per level) skill damage, +1 arrow every 2 levels. |
-| Z - Primary | **Pierce** | +10% (+10% per level) skill damage, +10% (+10% per level) draw speed. |
-| X - Secondary | **Laser Glaive** | +10% (+10% per level) skill damage, +1 (+1 per level) bounces. |
+| Z - Primary | **Pierce** | +20% (+20% per level) skill damage, +20% (+20% per level) arrow size. |
+| X - Secondary | **Laser Glaive** | +1 (+1 per level) bounces, +20% (+20% per level) damage per bounce. |
 | X - Secondary | **Laser Cyclone** | +10% (+10% per level) skill damage, +20% (+20% per level) cyclone size. |
-| C - Utility | **Blink** | +0.1s (+0.1s per level, up to 0.5s) invulnerability after the blink, +1 charge every 2 levels. |
-| C - Utility | **Warp Dart** | +25% (+25% per level) landing blast radius, +1 charge every 2 levels. |
+| C - Utility | **Blink** | +1 (+1 per level) charge. |
+| C - Utility | **Warp Dart** | +25% (+25% per level) landing blast radius, +0.5s (+0.5s per level) invulnerability after the teleport. |
 | V - Special | **Cluster Bomb**<br>Ancient Scepter: Mk7 Rockeye | +2 (+2 per level) bomblets, +15% (+15% per level) bomblet damage. |
 
 </details>
@@ -246,6 +246,17 @@ Numbers read the way the game writes item stacking: the gain at level 1, then th
 </details>
 
 <details>
+<summary><strong>Player drone</strong></summary>
+
+A player who dies while an ally lives becomes a drone. The drone's level is every point the player spent; after the revival the skill levels are back as they were.
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **Fire** | +20% (+20% per level) skill damage, heals the nearest ally for 10% of the damage dealt. |
+
+</details>
+
+<details>
 <summary><strong>Moded</strong></summary>
 
 Survivors from other mods get a generic bonus, by slot:
@@ -257,11 +268,13 @@ Survivors from other mods get a generic bonus, by slot:
 | C - Utility | -10% (-10% per level) cooldown, +1 charge every 2 levels. |
 | V - Special | +10% (+10% per level) skill damage, -8% (-8% per level) cooldown. |
 
+Your own upgrades for your survivor's skills: [For modders](For-modders).
+
 </details>
 
 ---
 ## Console commands
 Open the console with Shift + ~.
 
-`spp_status` - What loaded, this machine's network role, the team level, your free points and the level of each of your skills.  
+`spp_status` - What loaded, how many skills other mods registered, this machine's network role, the team level, your free points and the level of each of your skills.  
 `spp_points [n]` - Host or offline: gives every player n skill points (1 by default; a negative number takes them away).
