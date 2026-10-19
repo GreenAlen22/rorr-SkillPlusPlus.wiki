@@ -268,6 +268,8 @@ Survivors from other mods get a generic bonus, by slot:
 | C - Utility | -10% (-10% per level) cooldown, +1 charge every 2 levels. |
 | V - Special | +10% (+10% per level) skill damage, -8% (-8% per level) cooldown. |
 
+A skill its mod marks as primary (`is_primary`) outside slot Z gets the damage alone: the game never recalculates its cooldown and charges. Such a utility skill cannot be leveled.
+
 Your own upgrades for your survivor's skills: [For modders](For-modders).
 
 </details>
@@ -276,5 +278,5 @@ Your own upgrades for your survivor's skills: [For modders](For-modders).
 ## Console commands
 Open the console with Shift + ~.
 
-`spp_status` - What loaded, how many skills other mods registered, this machine's network role, the team level, your free points and the level of each of your skills.  
+`spp_status` - What loaded, how many skills and shot rules other mods added, this machine's network role, the team level, your free points and the level of each of your skills.  
 `spp_points [n]` - Host or offline: gives every player n skill points (1 by default; a negative number takes them away).
